@@ -1,0 +1,28 @@
+bf2227b358cc37d86ee85ca91238343fbd08e3c9e7529c5c3c02218c58b0bd9f214826f517f7e0ba1774e09b71a3a43905fdf9f3903e22cbb254907df695920c
+{
+ "date": "2026-12-26",
+ "windows": {
+  "version": "0.3.5",
+  "file": "https://raw.githubusercontent.com/nikolov1986-maker/nikolovs-player/main/files/NikolovsPlayer-Setup-0.3.5.exe",
+  "size": 8902279,
+  "sha256": "c1738f0fa93edaa2d010bc718313723cff80d7116d6b833e375eec8da3eecae9"
+ },
+ "android": {
+  "version": "0.3.5",
+  "file": "https://raw.githubusercontent.com/nikolov1986-maker/nikolovs-player/main/files/NikolovsPlayer-0.3.5.apk",
+  "size": 22334451,
+  "sha256": "33094b4db27dd7c3675a0f6e45837bfc0d57e1b92a86ec8126629f4c6bde37b1"
+ },
+ "bg": [
+  "Логата и имената на песните в списъка излизат по-бързо",
+  "Испанските радиа показват мачовете: Ла Лига, Шампионска лига, Лига Европа и Купата на краля",
+  "Поправени са счупените букви в имената на песните",
+  "Приложението само казва, когато има нова версия"
+ ],
+ "en": [
+  "Logos and song names in the list appear faster",
+  "Spanish radio shows the matches: La Liga, Champions League, Europa League and Copa del Rey",
+  "Broken letters in song names are repaired",
+  "The app tells you by itself when there is a new version"
+ ]
+}
