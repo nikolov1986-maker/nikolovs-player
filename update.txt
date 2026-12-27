@@ -1,28 +1,30 @@
-bf2227b358cc37d86ee85ca91238343fbd08e3c9e7529c5c3c02218c58b0bd9f214826f517f7e0ba1774e09b71a3a43905fdf9f3903e22cbb254907df695920c
+8b56325449fd9ad614967b14654bbdd16ecd3b630bdb78efcaef7f319431428a3cc9d061478fc0837414dd5106008309473b522b28deeacfe760d41cb71dec07
 {
- "date": "2026-12-26",
+ "date": "2026-12-27",
  "windows": {
-  "version": "0.3.5",
-  "file": "https://raw.githubusercontent.com/nikolov1986-maker/nikolovs-player/main/files/NikolovsPlayer-Setup-0.3.5.exe",
-  "size": 8902279,
-  "sha256": "c1738f0fa93edaa2d010bc718313723cff80d7116d6b833e375eec8da3eecae9"
+  "version": "0.3.6",
+  "file": "https://raw.githubusercontent.com/nikolov1986-maker/nikolovs-player/main/files/NikolovsPlayer-Setup-0.3.6.exe",
+  "size": 9152129,
+  "sha256": "4a618e32e0ca3e5075f9627a8e6c862a25a0dc53e4f740aa69d0804e1d71a514"
  },
  "android": {
-  "version": "0.3.5",
-  "file": "https://raw.githubusercontent.com/nikolov1986-maker/nikolovs-player/main/files/NikolovsPlayer-0.3.5.apk",
-  "size": 22334451,
-  "sha256": "33094b4db27dd7c3675a0f6e45837bfc0d57e1b92a86ec8126629f4c6bde37b1"
+  "version": "0.3.6",
+  "file": "https://raw.githubusercontent.com/nikolov1986-maker/nikolovs-player/main/files/NikolovsPlayer-0.3.6.apk",
+  "size": 22529323,
+  "sha256": "c2f08f99cbf3087c1335d283ea1f728fada4081585c10809667534ef3f0713af"
  },
  "bg": [
-  "Логата и имената на песните в списъка излизат по-бързо",
-  "Испанските радиа показват мачовете: Ла Лига, Шампионска лига, Лига Европа и Купата на краля",
-  "Поправени са счупените букви в имената на песните",
-  "Приложението само казва, когато има нова версия"
+  "Будилник: събужда те с радио, а ако станцията мълчи, със звънец",
+  "Добавяй станции с линк, от „Любими“",
+  "Запази любимите във файл и ги върни на друг компютър или телефон",
+  "Копирай песента или я потърси в YouTube, Spotify и Google",
+  "На компютъра: клавиши от всяка програма и пускане с Windows"
  ],
  "en": [
-  "Logos and song names in the list appear faster",
-  "Spanish radio shows the matches: La Liga, Champions League, Europa League and Copa del Rey",
-  "Broken letters in song names are repaired",
-  "The app tells you by itself when there is a new version"
+  "Alarm clock: wakes you with the radio, or with a bell if the station is silent",
+  "Add stations with a link, under “Favourites”",
+  "Save your favourites to a file and bring them back on another PC or phone",
+  "Copy the song or look for it on YouTube, Spotify and Google",
+  "On the PC: keys that work from every program, and start with Windows"
  ]
 }
