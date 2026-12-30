@@ -1,30 +1,32 @@
-8b56325449fd9ad614967b14654bbdd16ecd3b630bdb78efcaef7f319431428a3cc9d061478fc0837414dd5106008309473b522b28deeacfe760d41cb71dec07
+e58a3a6d6ff7c7d7ada107da6be499c5c06c504de9b769f593b16495888533c1e6de83f140e19ee29207d51420c51a4599e01169e91057917e84b0089dad020e
 {
- "date": "2026-12-27",
+ "date": "2026-12-30",
  "windows": {
-  "version": "0.3.6",
-  "file": "https://raw.githubusercontent.com/nikolov1986-maker/nikolovs-player/main/files/NikolovsPlayer-Setup-0.3.6.exe",
-  "size": 9152129,
-  "sha256": "4a618e32e0ca3e5075f9627a8e6c862a25a0dc53e4f740aa69d0804e1d71a514"
+  "version": "0.3.7",
+  "file": "https://raw.githubusercontent.com/nikolov1986-maker/nikolovs-player/main/files/NikolovsPlayer-Setup-0.3.7.exe",
+  "size": 9209858,
+  "sha256": "1ed781d69e6b992d1518e701e2e4689d89f03324d3665589c784b960c6948076"
  },
  "android": {
-  "version": "0.3.6",
-  "file": "https://raw.githubusercontent.com/nikolov1986-maker/nikolovs-player/main/files/NikolovsPlayer-0.3.6.apk",
-  "size": 22529323,
-  "sha256": "c2f08f99cbf3087c1335d283ea1f728fada4081585c10809667534ef3f0713af"
+  "version": "0.3.7",
+  "file": "https://raw.githubusercontent.com/nikolov1986-maker/nikolovs-player/main/files/NikolovsPlayer-0.3.7.apk",
+  "size": 22614579,
+  "sha256": "657ed69dd12a81e61a9c0c9113611d51839c722cb9ec442f8bca641944b6185a"
  },
  "bg": [
-  "Будилник: събужда те с радио, а ако станцията мълчи, със звънец",
-  "Добавяй станции с линк, от „Любими“",
-  "Запази любимите във файл и ги върни на друг компютър или телефон",
-  "Копирай песента или я потърси в YouTube, Spotify и Google",
-  "На компютъра: клавиши от всяка програма и пускане с Windows"
+  "На телефона: в колата радиото тръгва само, щом отвориш приложението. Избери колите си в Настройки",
+  "Големи букви: имената не се режат, а размерът се избира в Настройки",
+  "Логата не премигват при скролване, бутоните в режим кола се побират",
+  "На компютъра: в изгледа Кула всичко се побира и с най-големите букви",
+  "Говорещи радиа: точно предаване сега и следващото, от програмата на самата станция. Нови: Радио Фокус и esRadio",
+  "От 0.3.6: будилник, станции с линк, любимите във файл, копиране и търсене на песента"
  ],
  "en": [
-  "Alarm clock: wakes you with the radio, or with a bell if the station is silent",
-  "Add stations with a link, under “Favourites”",
-  "Save your favourites to a file and bring them back on another PC or phone",
-  "Copy the song or look for it on YouTube, Spotify and Google",
-  "On the PC: keys that work from every program, and start with Windows"
+  "On the phone: in the car the radio starts by itself when you open the app. Choose your cars in Settings",
+  "Large letters: names are no longer cut, and the size can be chosen in Settings",
+  "Logos do not flicker while scrolling, the buttons of the car mode fit",
+  "On the PC: in the look Tower everything fits with the largest letters too",
+  "Talk radio: the exact show now and the next one, from the station's own programme. New: Radio Focus and esRadio",
+  "From 0.3.6: alarm clock, stations with a link, favourites in a file, copy or look for the song"
  ]
 }
